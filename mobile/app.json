@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Solana Fighter",
+    "slug": "solana-fighter",
+    "version": "3.0.0",
+    "scheme": "satsarcade",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.yourbrand.solanafighter", "buildNumber": "3.0.0" },
+    "android": { "package": "com.yourbrand.solanafighter", "versionCode": 23 },
+    "extra": {
+      "API_BASE": "http://localhost:3000",
+      "WS_BASE": "ws://localhost:3000",
+      "SSE_BASE": "http://localhost:3000",
+      "EXPO_PUBLIC_SUPABASE_URL": "https://YOUR_PROJECT.supabase.co",
+      "EXPO_PUBLIC_SUPABASE_ANON": "YOUR_ANON",
+      "ADMIN_UID": "YOUR_SUPABASE_USER_ID",
+      "ACCENT_HEX": "#00E5FF"
+    }
+  }
+}
